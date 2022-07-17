@@ -1,0 +1,1 @@
+Copyright (C) By [_**Rubyz Team**_](https://chat.whatsapp.com/JX5BZVN3Ys5CmdTPF7kWZ2)
